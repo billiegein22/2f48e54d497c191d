@@ -1,0 +1,327 @@
+[Script Info]
+Title: English (US)
+Original Script: happinet  [http://www.crunchyroll.com/user/happinet]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,0010,0010,0010,1
+Style: Main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Flashback_Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Narration,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000050,&H00000050,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Main - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Italics - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Flashback - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Flashback_Italics - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Sign_Basic,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Episode_Title,Times New Roman,24,&H00FFFFFF,&H000000FF,&H64FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0010,0010,0080,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:16.27,0:00:17.45,Main,KAI,0000,0000,0000,,Your sword...
+Dialogue: 0,0:00:17.45,0:00:20.95,Main,KAI,0000,0000,0000,,Every time it breaks, \Nit regenerates, doesn't it?
+Dialogue: 0,0:00:21.35,0:00:22.50,Main,KAI,0000,0000,0000,,In a split second...
+Dialogue: 0,0:00:22.50,0:00:26.96,Main,KAI,0000,0000,0000,,Reiren's barriers worked just fine.
+Dialogue: 0,0:00:27.47,0:00:31.88,Main,KAI,0000,0000,0000,,But your sword regenerated instantly\Nas it broke through each one.
+Dialogue: 0,0:00:33.08,0:00:35.44,Main,AVATAR ALFREYA,0000,0000,0000,,This indeed is the work of heaven,
+Dialogue: 0,0:00:35.44,0:00:39.31,Main,AVATAR ALFREYA,0000,0000,0000,,an absolute power that cannot be \Nblocked by a mere magic item.
+Dialogue: 0,0:00:41.91,0:00:43.89,Main,AVATAR ALFREYA,0000,0000,0000,,There is no need for magic items.
+Dialogue: 0,0:00:43.89,0:00:46.37,Main,AVATAR ALFREYA,0000,0000,0000,,There is no need for celestials!
+Dialogue: 0,0:00:46.37,0:00:48.94,Main,AVATAR ALFREYA,0000,0000,0000,,Acknowledge me, the hero, \Nto be crowned in the heavens
+Dialogue: 0,0:00:49.46,0:00:51.66,Main,AVATAR ALFREYA,0000,0000,0000,,and simply be my slave.
+Dialogue: 0,0:00:53.10,0:00:54.98,Main,AVATAR ALFREYA,0000,0000,0000,,Divine Gift of the King's Sword!
+Dialogue: 0,0:00:57.59,0:01:03.52,Main,KAI,0000,0000,0000,,I thought the four heroes fought\N to protect their people.
+Dialogue: 0,0:01:04.79,0:01:07.00,Main,AVATAR ALFREYA,0000,0000,0000,,The prattling of a weak race.
+Dialogue: 0,0:01:07.88,0:01:09.26,Main,KAI,0000,0000,0000,,I'll show you...
+Dialogue: 0,0:01:09.91,0:01:12.25,Main,KAI,0000,0000,0000,,the spirit we humans have built up...
+Dialogue: 0,0:01:13.55,0:01:15.58,Main,KAI,0000,0000,0000,,because of that weakness.
+Dialogue: 0,0:01:28.27,0:01:32.82,Main,CAPTION,0000,0000,0000,,{\fad(250,0)\pos(320,330)\fnArial\bord0\c&HFFFFFF&\3c&HF3E65F&\shad1.5\fs26\fscy130\4c&H808080&}Why Does Nobody\N\NRemember {\c&HFFFFFF&\3c&HBCBE4C&\bord2\blur2\shad0}Me {\3c&HF3E65F&\blur0\bord0\shad1.5}in This {\3c&H9531C0&\c&HFFFFFF&\bord2\blur2\shad0}World{\3c&HF3E65F&\blur0\bord0\shad1.5}?
+Dialogue: 0,0:02:47.10,0:02:52.02,Episode_Title,CAPTION,0000,0000,0000,,{\fad(425,0)\blur6}Episode 8\N"Celestial Purgatory"
+Dialogue: 0,0:02:55.11,0:02:56.88,Main,JEANNE,0000,0000,0000,,Reiren, are you all right?
+Dialogue: 0,0:02:57.33,0:02:58.90,Main,REIREN,0000,0000,0000,,Of course I am.
+Dialogue: 0,0:02:59.28,0:03:00.32,Main,REIREN,0000,0000,0000,,However...
+Dialogue: 0,0:03:04.83,0:03:05.70,Main,AVATAR ALFREYA,0000,0000,0000,,Disappear!
+Dialogue: 0,0:03:10.33,0:03:14.18,Main,AVATAR ALFREYA,0000,0000,0000,,Return to dust!
+Dialogue: 0,0:03:21.16,0:03:22.97,Main,AVATAR ALFREYA,0000,0000,0000,,Clever bastard...
+Dialogue: 0,0:03:23.51,0:03:26.75,Main,JEANNE,0000,0000,0000,,In terms of just sword skills, is Kai better?
+Dialogue: 0,0:03:26.75,0:03:27.85,Main,REIREN,0000,0000,0000,,I think so.
+Dialogue: 0,0:03:28.36,0:03:29.39,Main,REIREN,0000,0000,0000,,Still...
+Dialogue: 0,0:03:30.11,0:03:33.27,Main,AVATAR ALFREYA,0000,0000,0000,,I no longer need this!
+Dialogue: 0,0:03:37.95,0:03:39.26,Main,AVATAR ALFREYA,0000,0000,0000,,Collapse.
+Dialogue: 0,0:03:55.03,0:03:57.96,Main,JEANNE,0000,0000,0000,,Is he about to drop the angel palace?!
+Dialogue: 0,0:03:59.26,0:04:00.58,Main,REIREN,0000,0000,0000,,Lend me your strength.
+Dialogue: 0,0:04:01.99,0:04:04.07,Main,REIREN,0000,0000,0000,,Let's defeat Alfreya!
+Dialogue: 0,0:04:07.81,0:04:08.93,Main,KAI,0000,0000,0000,,I'm not done yet!
+Dialogue: 0,0:04:19.56,0:04:21.00,Main,AVATAR ALFREYA,0000,0000,0000,,You fool!
+Dialogue: 0,0:04:23.01,0:04:26.28,Main,AVATAR ALFREYA,0000,0000,0000,,It's over... human.
+Dialogue: 0,0:04:28.25,0:04:30.49,Italics,KAI {M},0000,0000,0000,,He's not coming to his senses...
+Dialogue: 0,0:04:30.49,0:04:32.35,Italics,KAI {M},0000,0000,0000,,unlike with Vanessa...
+Dialogue: 0,0:04:34.12,0:04:36.33,Main,REIREN,0000,0000,0000,,Respond, seven princesses.
+Dialogue: 0,0:04:47.87,0:04:50.72,Main,REIREN,0000,0000,0000,,Longbow of the Moon, True Moon!
+Dialogue: 0,0:04:52.73,0:04:55.37,Main,REIREN,0000,0000,0000,,We only get one chance. Don't miss.
+Dialogue: 0,0:04:55.37,0:04:56.77,Main,JEANNE,0000,0000,0000,,Of course!
+Dialogue: 0,0:04:59.86,0:05:01.44,Main,JEANNE,0000,0000,0000,,Pierce through!
+Dialogue: 0,0:05:32.43,0:05:35.52,Main,AVATAR ALFREYA,0000,0000,0000,,You inferior race!
+Dialogue: 0,0:05:36.35,0:05:38.44,Main,KAI,0000,0000,0000,,Just... one more attack!
+Dialogue: 0,0:05:38.77,0:05:40.86,Main,AVATAR ALFREYA,0000,0000,0000,,Die!
+Dialogue: 0,0:05:42.53,0:05:44.74,Main,KAI,0000,0000,0000,,I'll turn the tables on you!
+Dialogue: 0,0:06:08.60,0:06:10.93,Main,ALFREYA,0000,0000,0000,,How terrible...
+Dialogue: 0,0:06:11.48,0:06:15.70,Main,ALFREYA,0000,0000,0000,,To think I would be the one \Nto lose his wings and fall to earth...
+Dialogue: 0,0:06:16.27,0:06:18.54,Main,KAI,0000,0000,0000,,Have you come to your senses?
+Dialogue: 0,0:06:19.43,0:06:20.81,Main,REIREN,0000,0000,0000,,Lord Alfreya!
+Dialogue: 0,0:06:23.67,0:06:27.15,Main,ALFREYA,0000,0000,0000,,This place... will soon fall.
+Dialogue: 0,0:06:28.45,0:06:31.58,Main,ALFREYA,0000,0000,0000,,Make haste... and get to safety.
+Dialogue: 0,0:06:32.99,0:06:36.48,Main,ALFREYA,0000,0000,0000,,Reiren... I no longer...
+Dialogue: 0,0:06:36.90,0:06:39.44,Main,ALFREYA,0000,0000,0000,,deserve to be... adored by you.
+Dialogue: 0,0:06:40.53,0:06:41.67,Main,REIREN,0000,0000,0000,,That's not true...
+Dialogue: 0,0:06:49.73,0:06:54.22,Main,ALFREYA,0000,0000,0000,,Tell the celestials...
+Dialogue: 0,0:06:55.65,0:06:59.72,Main,ALFREYA,0000,0000,0000,,that this was... all my doing.
+Dialogue: 0,0:07:00.49,0:07:01.58,Main,ALFREYA,0000,0000,0000,,Reiren...
+Dialogue: 0,0:07:04.44,0:07:08.17,Italics,KAI {M},0000,0000,0000,,It's the same as what happened to Vanessa.
+Dialogue: 0,0:07:08.17,0:07:09.95,Main,ALFREYA,0000,0000,0000,,Human...
+Dialogue: 0,0:07:10.99,0:07:14.70,Main,ALFREYA,0000,0000,0000,,I... received something from Sid.
+Dialogue: 0,0:07:15.80,0:07:17.37,Main,ALFREYA,0000,0000,0000,,He entrusted to me...
+Dialogue: 0,0:07:17.81,0:07:20.08,Main,ALFREYA,0000,0000,0000,,these words.
+Dialogue: 0,0:07:21.37,0:07:26.86,Main,ALFREYA,0000,0000,0000,,It exists... no, it was supposed to exist...
+Dialogue: 0,0:07:27.80,0:07:29.90,Main,ALFREYA,0000,0000,0000,,That's what Sid told me...
+Dialogue: 0,0:07:30.80,0:07:32.48,Main,KAI,0000,0000,0000,,Supposed to exist?
+Dialogue: 0,0:07:33.33,0:07:35.87,Main,KAI,0000,0000,0000,,What was he talking about?
+Dialogue: 0,0:07:35.87,0:07:38.78,Main,ALFREYA,0000,0000,0000,,I don't know. But...
+Dialogue: 0,0:07:38.78,0:07:41.36,Main,ALFREYA,0000,0000,0000,,He was very frustrated.
+Dialogue: 0,0:07:41.36,0:07:42.27,Main,KAI,0000,0000,0000,,What?
+Dialogue: 0,0:07:42.27,0:07:49.13,Main,ALFREYA,0000,0000,0000,,Listen, human... The cause of \Nthe world reincarnation is...
+Dialogue: 0,0:07:49.98,0:07:51.24,Main,ALFREYA,0000,0000,0000,,Hatred.
+Dialogue: 0,0:07:52.73,0:07:56.70,Main,ALFREYA,0000,0000,0000,,I... acknowledge you.
+Dialogue: 0,0:07:58.26,0:07:59.87,Main,ALFREYA,0000,0000,0000,,Even though you're human,
+Dialogue: 0,0:07:59.87,0:08:04.06,Main,ALFREYA,0000,0000,0000,,the sight of you risking your life for an elf...
+Dialogue: 0,0:08:04.84,0:08:06.15,Main,ALFREYA,0000,0000,0000,,That in itself...
+Dialogue: 0,0:08:08.95,0:08:13.34,Main,ALFREYA,0000,0000,0000,,You, who touched upon the taboo code...
+Dialogue: 0,0:08:14.46,0:08:20.32,Main,ALFREYA,0000,0000,0000,,Shatter... the hatred that lurks in this world!
+Dialogue: 0,0:08:26.53,0:08:28.16,Main,REIREN,0000,0000,0000,,Lord Alfreya...
+Dialogue: 0,0:08:44.54,0:08:46.17,Main,VICIOUS,0000,0000,0000,,Lord Alfreya...
+Dialogue: 0,0:08:48.61,0:08:49.84,Main,GREAT ELDER,0000,0000,0000,,I see.
+Dialogue: 0,0:08:50.26,0:08:52.80,Main,GREAT ELDER,0000,0000,0000,,I'm glad everyone is safe.
+Dialogue: 0,0:08:52.80,0:08:56.24,Main,RAPHAELO,0000,0000,0000,,Still, we angels were unable to do anything
+Dialogue: 0,0:08:56.24,0:08:58.91,Main,RAPHAELO,0000,0000,0000,,despite noticing the changes in our Lord.
+Dialogue: 0,0:08:59.32,0:09:02.00,Main,GREAT ELDER,0000,0000,0000,,That goes for the elves as well.
+Dialogue: 0,0:09:02.57,0:09:04.52,Main,KAI,0000,0000,0000,,Allow me to ask one thing.
+Dialogue: 0,0:09:05.19,0:09:07.48,Main,KAI,0000,0000,0000,,When did Alfreya's behavior change?
+Dialogue: 0,0:09:07.99,0:09:11.94,Main,KAI,0000,0000,0000,,Could it be when that monster \Nhe referred to as his subordinate,
+Dialogue: 0,0:09:12.44,0:09:15.11,Main,KAI,0000,0000,0000,,Last Riser, appeared?
+Dialogue: 0,0:09:15.38,0:09:16.42,Main,RAPHAELO,0000,0000,0000,,That's right.
+Dialogue: 0,0:09:16.89,0:09:19.57,Main,RAPHAELO,0000,0000,0000,,It was when that thing appeared
+Dialogue: 0,0:09:19.57,0:09:23.83,Main,RAPHAELO,0000,0000,0000,,that our Lord began to grow \Ndistant from his fellow angels.
+Dialogue: 0,0:09:26.87,0:09:28.54,Italics,KAI {M},0000,0000,0000,,If it was the hero's subordinate,
+Dialogue: 0,0:09:29.51,0:09:31.69,Italics,KAI {M},0000,0000,0000,,why would it attack him?
+Dialogue: 0,0:09:33.41,0:09:37.63,Italics,KAI {M},0000,0000,0000,,That thing first appeared \Nwhen I rescued Rinne.
+Dialogue: 0,0:09:38.38,0:09:40.83,Italics,KAI {M},0000,0000,0000,,It was as if it were monitoring her.
+Dialogue: 0,0:09:42.95,0:09:46.72,Italics,KAI {M},0000,0000,0000,,Is Rinne going to be targeted again?
+Dialogue: 0,0:09:48.06,0:09:50.98,Sign_Basic,CAPTION,0000,0000,0000,,{\fad(350,0)\fnArial\bord1\c&HFFFFFF&\3c&HFFFFFF&\shad0\fs13\blur2\pos(150,250)\3a&HB0&}Why Does Nobody\N\NRemember {\c&HFFFFFF&\3c&HBCBE4C&\bord2\3a&H80&}Me {\3c&HFFFFFF&\3a&HB0&\bord1}in This {\3c&H9531C0&\c&HFFFFFF&\bord2\3a&H80&}World{\3c&HFFFFFF&\3a&HB0&\bord1}?
+Dialogue: 0,0:09:51.06,0:09:53.98,Sign_Basic,CAPTION,0000,0000,0000,,{\fad(325,0)\pos(490,250)\fnArial\bord1\c&H000000&\3c&HFFFFFF&\shad0\fs13\blur2}Why Does Nobody\N\NRemember {\c&HFFFFFF&\3c&HBCBE4C&\bord2}Me {\3c&HFFFFFF&\c&H000000&\bord1}in This {\3c&H9531C0&\c&HFFFFFF&\bord2}World{\c&H000000&\3c&HFFFFFF&\bord1}?
+Dialogue: 0,0:10:05.72,0:10:06.57,Main,SID,0000,0000,0000,,Rinne!
+Dialogue: 0,0:10:11.81,0:10:13.75,Main,SID,0000,0000,0000,,Were you the ones who did this?!
+Dialogue: 0,0:10:18.49,0:10:19.56,Main,KAI,0000,0000,0000,,Rinne...
+Dialogue: 0,0:10:23.62,0:10:24.30,Main,RINNE,0000,0000,0000,,Oh, Kai!
+Dialogue: 0,0:10:24.30,0:10:25.19,Main,KAI,0000,0000,0000,,H-Hey...
+Dialogue: 0,0:10:27.18,0:10:28.89,Main,KAI,0000,0000,0000,,I'm glad you woke up.
+Dialogue: 0,0:10:29.70,0:10:30.82,Main,KAI,0000,0000,0000,,Are you okay?
+Dialogue: 0,0:10:31.22,0:10:32.09,Main,RINNE,0000,0000,0000,,Yeah...
+Dialogue: 0,0:10:33.09,0:10:36.75,Main,KAI,0000,0000,0000,,I was worried about how \Nlong you were sleeping.
+Dialogue: 0,0:10:37.77,0:10:41.54,Main,RINNE,0000,0000,0000,,I had a dream. A scary dream.
+Dialogue: 0,0:10:42.89,0:10:44.06,Main,KAI,0000,0000,0000,,I see.
+Dialogue: 0,0:10:45.37,0:10:46.95,Main,JEANNE,0000,0000,0000,,May I intrude?
+Dialogue: 0,0:10:46.95,0:10:49.12,Main,RINNE,0000,0000,0000,,Jeannie! When did you get here?!
+Dialogue: 0,0:10:49.12,0:10:50.93,Main,JEANNE,0000,0000,0000,,I've been here this whole time.
+Dialogue: 0,0:10:50.93,0:10:52.96,Main,JEANNE,0000,0000,0000,,You only see Kai, don't you?
+Dialogue: 0,0:10:52.96,0:10:55.36,Main,RINNE,0000,0000,0000,,U-Um...
+Dialogue: 0,0:10:58.59,0:11:00.05,Main,JEANNE,0000,0000,0000,,I told you, didn't I?
+Dialogue: 0,0:11:00.05,0:11:03.72,Main,JEANNE,0000,0000,0000,,That once the fight was over, \NI'd be asking about you...
+Dialogue: 0,0:11:04.25,0:11:06.31,Main,RINNE,0000,0000,0000,,Y-Yeah...
+Dialogue: 0,0:11:08.92,0:11:10.22,Main,JEANNE,0000,0000,0000,,I see...
+Dialogue: 0,0:11:11.07,0:11:14.02,Main,JEANNE,0000,0000,0000,,I was warned by Falin to be cautious,
+Dialogue: 0,0:11:14.02,0:11:17.73,Main,JEANNE,0000,0000,0000,,and I had a feeling you weren't human.
+Dialogue: 0,0:11:18.42,0:11:22.60,Main,JEANNE,0000,0000,0000,,But you don't even know what race you are, huh?
+Dialogue: 0,0:11:23.19,0:11:24.07,Main,RINNE,0000,0000,0000,,Yeah.
+Dialogue: 0,0:11:25.10,0:11:26.97,Main,KAI,0000,0000,0000,,I'm sorry for not telling you this whole time.
+Dialogue: 0,0:11:27.57,0:11:31.79,Main,JEANNE,0000,0000,0000,,Did you think that I'd burn you \Nat the stake if you told the truth?
+Dialogue: 0,0:11:32.24,0:11:34.61,Main,KAI,0000,0000,0000,,It would be a natural act for \Na Rebel Army commander.
+Dialogue: 0,0:11:34.61,0:11:35.09,Main,RINNE,0000,0000,0000,,What?
+Dialogue: 0,0:11:35.09,0:11:38.94,Main,JEANNE,0000,0000,0000,,You're right, I would have probably \Nthought you were a demon spy.
+Dialogue: 0,0:11:38.94,0:11:40.14,Main,RINNE,0000,0000,0000,,What?!
+Dialogue: 0,0:11:40.66,0:11:42.94,Main,JEANNE,0000,0000,0000,,But Kai told me...
+Dialogue: 0,0:11:44.02,0:11:47.93,Main,JEANNE,0000,0000,0000,,that you challenged the hero \Nof the demons with him
+Dialogue: 0,0:11:47.93,0:11:50.15,Main,JEANNE,0000,0000,0000,,and you even saved me, a human.
+Dialogue: 0,0:11:52.78,0:11:56.60,Main,JEANNE,0000,0000,0000,,With achievements like that, \NI really have to believe you.
+Dialogue: 0,0:11:57.62,0:11:59.15,Main,RINNE,0000,0000,0000,,Jeannie...
+Dialogue: 0,0:11:59.15,0:12:04.03,Main,KAI,0000,0000,0000,,Yeah, you have my word \Nthat Rinne is on humanity's side.
+Dialogue: 0,0:12:05.34,0:12:09.20,Main,RINNE,0000,0000,0000,,For me... being with Kai is really all I need...
+Dialogue: 0,0:12:10.61,0:12:15.32,Main,RINNE,0000,0000,0000,,But I kind of feel happy \Nthat you believe in me, Jeannie.
+Dialogue: 0,0:12:16.55,0:12:18.92,Main,JEANNE,0000,0000,0000,,Yes, I feel the same way.
+Dialogue: 0,0:12:19.55,0:12:22.84,Main,KAI,0000,0000,0000,,I feel like we should tell Saki and Ashran, too,
+Dialogue: 0,0:12:23.55,0:12:25.39,Main,KAI,0000,0000,0000,,but they might really be shocked.
+Dialogue: 0,0:12:25.39,0:12:28.43,Main,JEANNE,0000,0000,0000,,Yes, even if they're all right with it,
+Dialogue: 0,0:12:28.43,0:12:31.27,Main,JEANNE,0000,0000,0000,,it may cause discord \Namong the other soldiers.
+Dialogue: 0,0:12:31.87,0:12:36.64,Main,JEANNE,0000,0000,0000,,Therefore, I believe it'd be better to keep \Nthis secret to ourselves a bit longer.
+Dialogue: 0,0:12:37.67,0:12:39.86,Main,RINNE,0000,0000,0000,,Okay, a secret then.
+Dialogue: 0,0:12:42.94,0:12:46.86,Main,JEANNE,0000,0000,0000,,Um... May I touch them?
+Dialogue: 0,0:12:47.32,0:12:48.08,Main,RINNE,0000,0000,0000,,Huh?
+Dialogue: 0,0:12:49.54,0:12:53.21,Main,JEANNE,0000,0000,0000,,Oh... they're so soft!
+Dialogue: 0,0:12:53.21,0:12:55.31,Main,RINNE,0000,0000,0000,,Y-Yeah...
+Dialogue: 0,0:12:56.67,0:12:57.67,Main,JEANNE,0000,0000,0000,,What's wrong?
+Dialogue: 0,0:12:57.67,0:13:01.51,Main,RINNE,0000,0000,0000,,Um... I-It tickles...
+Dialogue: 0,0:13:03.73,0:13:04.88,Main,JEANNE,0000,0000,0000,,Oh?
+Dialogue: 0,0:13:05.15,0:13:07.86,Main,RINNE,0000,0000,0000,,Ah! H-Hey, Jeannie!
+Dialogue: 0,0:13:11.71,0:13:13.48,Main,JEANNE,0000,0000,0000,,Is this the spot? Or here?!
+Dialogue: 0,0:13:13.48,0:13:17.23,Main,RINNE,0000,0000,0000,,Ah, Jeannie is being mean to me!
+Dialogue: 0,0:13:18.49,0:13:20.63,Main,JEANNE,0000,0000,0000,,I'm sorry, I couldn't help myself.
+Dialogue: 0,0:13:25.46,0:13:26.82,Main,GREAT ELDER,0000,0000,0000,,For the next year,
+Dialogue: 0,0:13:27.33,0:13:31.28,Main,GREAT ELDER,0000,0000,0000,,humans will not be allowed \Nto enter our vast forest.
+Dialogue: 0,0:13:32.02,0:13:35.86,Main,GREAT ELDER,0000,0000,0000,,Celestials will not be allowed \Nto enter human cities.
+Dialogue: 0,0:13:36.74,0:13:38.85,Main,GREAT ELDER,0000,0000,0000,,Do we have an agreement,
+Dialogue: 0,0:13:38.85,0:13:41.22,Main,GREAT ELDER,0000,0000,0000,,Human Commander Jeanne?
+Dialogue: 0,0:13:41.86,0:13:43.51,Main,JEANNE,0000,0000,0000,,Understood.
+Dialogue: 0,0:13:43.51,0:13:47.93,Main,JEANNE,0000,0000,0000,,I'll see to it that the Io Rebel Army \Nabides by your terms.
+Dialogue: 0,0:13:48.58,0:13:53.79,Main,GREAT ELDER,0000,0000,0000,,Then the truce is officially forged.
+Dialogue: 0,0:13:54.51,0:13:57.53,Main,GREAT ELDER,0000,0000,0000,,The witnesses will be everyone \Nwho is present here.
+Dialogue: 0,0:14:03.48,0:14:04.67,Main,JEANNE,0000,0000,0000,,What's this?
+Dialogue: 0,0:14:04.67,0:14:06.15,Main,GREAT ELDER,0000,0000,0000,,Please take it.
+Dialogue: 0,0:14:12.38,0:14:14.43,Main,JEANNE,0000,0000,0000,,The Longbow of the Moon.
+Dialogue: 0,0:14:14.43,0:14:16.22,Main,JEANNE,0000,0000,0000,,But it was damaged. How...
+Dialogue: 0,0:14:17.21,0:14:19.26,Main,KAI,0000,0000,0000,,Are these...
+Dialogue: 0,0:14:19.72,0:14:23.30,Main,REIREN,0000,0000,0000,,They're the bullets you were \Nusing to cancel magic.
+Dialogue: 0,0:14:23.86,0:14:25.84,Main,KAI,0000,0000,0000,,These are modified elven bullets?
+Dialogue: 0,0:14:26.20,0:14:27.80,Main,REIREN,0000,0000,0000,,Is that what they're called?
+Dialogue: 0,0:14:28.35,0:14:30.83,Main,REIREN,0000,0000,0000,,When I spoke of the kind of weapons you use,
+Dialogue: 0,0:14:30.83,0:14:34.64,Main,REIREN,0000,0000,0000,,the dwarves took interest in them \Nand built these right away.
+Dialogue: 0,0:14:35.16,0:14:39.86,Main,REIREN,0000,0000,0000,,By the way, I was the one \Nwho smelted the iris ore of those bullets.
+Dialogue: 0,0:14:39.86,0:14:42.80,Main,REIREN,0000,0000,0000,,You should name them something like \N"Sacred Light Elven Bullets."
+Dialogue: 0,0:14:43.48,0:14:45.38,Main,KAI,0000,0000,0000,,Real elven-made bullets, huh?
+Dialogue: 0,0:14:46.29,0:14:47.71,Main,KAI,0000,0000,0000,,Amazing.
+Dialogue: 0,0:14:48.54,0:14:50.41,Main,GREAT ELDER,0000,0000,0000,,It is our thanks to you.
+Dialogue: 0,0:14:50.90,0:14:56.34,Main,GREAT ELDER,0000,0000,0000,,If it hadn't been for you, the celestials \Nwould have plunged into civil war.
+Dialogue: 0,0:14:57.82,0:15:01.47,Main,GREAT ELDER,0000,0000,0000,,Additionally, you are planning to fight against
+Dialogue: 0,0:15:01.47,0:15:05.17,Main,GREAT ELDER,0000,0000,0000,,the spirits to the south and the mythical \Nbeasts to the west, aren't you?
+Dialogue: 0,0:15:05.47,0:15:10.51,Main,JEANNE,0000,0000,0000,,My apologies, but we cannot allow\N other races to know of our plans.
+Dialogue: 0,0:15:10.94,0:15:12.46,Main,GREAT ELDER,0000,0000,0000,,A wise decision.
+Dialogue: 0,0:15:13.00,0:15:18.85,Main,GREAT ELDER,0000,0000,0000,,Either way, you will need to pass \Nthrough celestial forests and fields.
+Dialogue: 0,0:15:18.85,0:15:21.70,Main,GREAT ELDER,0000,0000,0000,,Will you not need a guide?
+Dialogue: 0,0:15:22.44,0:15:25.69,Main,JEANNE,0000,0000,0000,,I suppose we may, however...
+Dialogue: 0,0:15:26.46,0:15:30.70,Main,GREAT ELDER,0000,0000,0000,,I will have one of our \Nrepresentatives accompany you.
+Dialogue: 0,0:15:31.56,0:15:33.54,Main,JEANNE,0000,0000,0000,,I don't understand your reasoning.
+Dialogue: 0,0:15:33.54,0:15:35.10,Main,JEANNE,0000,0000,0000,,Could you please elaborate?
+Dialogue: 0,0:15:36.68,0:15:41.37,Main,GREAT ELDER,0000,0000,0000,,We want to know what, exactly, \Nhappened to Lord Alfreya.
+Dialogue: 0,0:15:41.90,0:15:46.78,Main,GREAT ELDER,0000,0000,0000,,When I think back on it, \Nit was then that he began to act strangely.
+Dialogue: 0,0:15:46.78,0:15:48.13,Main,KAI,0000,0000,0000,,Then?
+Dialogue: 0,0:15:48.51,0:15:54.68,Main,GREAT ELDER,0000,0000,0000,,About ten years ago, \NLord Alfreya confronted an intruder,
+Dialogue: 0,0:15:54.68,0:15:57.10,Main,GREAT ELDER,0000,0000,0000,,who had crossed the western border...
+Dialogue: 0,0:15:57.85,0:16:02.36,Main,GREAT ELDER,0000,0000,0000,,The hero of the mythical beasts, \Nthe Fang King, Rath=IE...
+Dialogue: 0,0:16:03.63,0:16:05.65,Main,RAPHAELO,0000,0000,0000,,I saw them.
+Dialogue: 0,0:16:05.65,0:16:07.89,Main,RAPHAELO,0000,0000,0000,,Neither had subordinates with them.
+Dialogue: 0,0:16:07.89,0:16:10.28,Main,RAPHAELO,0000,0000,0000,,They confronted each other for a few hours...
+Dialogue: 0,0:16:11.04,0:16:12.70,Main,RAPHAELO,0000,0000,0000,,However, that sight...
+Dialogue: 0,0:16:13.27,0:16:17.11,Main,RAPHAELO,0000,0000,0000,,made it seem like they were \Ncolluding and conspiring something.
+Dialogue: 0,0:16:17.91,0:16:23.97,Main,RAPHAELO,0000,0000,0000,,It was soon after that the Last Riser \Nappeared at our Lord's side.
+Dialogue: 0,0:16:24.75,0:16:26.02,Main,JEANNE,0000,0000,0000,,I see.
+Dialogue: 0,0:16:26.61,0:16:33.28,Main,JEANNE,0000,0000,0000,,So you wish to aid our expedition \Nin return for learning the truth.
+Dialogue: 0,0:16:34.76,0:16:37.76,Main,REIREN,0000,0000,0000,,How heartless of you, Great Elder.
+Dialogue: 0,0:16:38.46,0:16:41.47,Main,REIREN,0000,0000,0000,,Whoever accompanies them \Nis effectively a hostage.
+Dialogue: 0,0:16:41.81,0:16:43.47,Main,REIREN,0000,0000,0000,,If anyone were to break the truce,
+Dialogue: 0,0:16:43.47,0:16:45.44,Main,REIREN,0000,0000,0000,,they would be the first to get executed.
+Dialogue: 0,0:16:45.81,0:16:48.44,Main,REIREN,0000,0000,0000,,Who would ever volunteer \Nto be a sacrifice like—
+Dialogue: 0,0:16:48.44,0:16:49.65,Main,GREAT ELDER,0000,0000,0000,,You will.
+Dialogue: 0,0:16:49.65,0:16:53.86,Main,REIREN,0000,0000,0000,,Oh, I will. What a shame for— Huh?
+Dialogue: 0,0:16:54.37,0:16:57.74,Main,GREAT ELDER,0000,0000,0000,,You will accompany them, Reiren.
+Dialogue: 0,0:16:57.74,0:16:59.47,Main,REIREN,0000,0000,0000,,Hold on a minute!
+Dialogue: 0,0:16:59.47,0:17:03.12,Main,REIREN,0000,0000,0000,,What's the meaning of this?!\N I had heard nothing of this!
+Dialogue: 0,0:17:03.12,0:17:04.87,Main,GREAT ELDER,0000,0000,0000,,That's because I've just now decided.
+Dialogue: 0,0:17:04.87,0:17:06.37,Main,REIREN,0000,0000,0000,,Why is it me?
+Dialogue: 0,0:17:06.65,0:17:13.82,Main,GREAT ELDER,0000,0000,0000,,Because you haven't budged one step \Nfrom that human named Kai.
+Dialogue: 0,0:17:13.82,0:17:14.55,Main,REIREN,0000,0000,0000,,Wha?!
+Dialogue: 0,0:17:14.55,0:17:17.07,Main,RINNE,0000,0000,0000,,Yes! I was wondering about that, too!
+Dialogue: 0,0:17:17.55,0:17:19.55,Main,REIREN,0000,0000,0000,,N-No, you have it all wrong!\NI just happened to be—
+Dialogue: 0,0:17:19.55,0:17:23.64,Main,RINNE,0000,0000,0000,,You can't try to play it off. \NYou're after Kai, aren't you?!
+Dialogue: 0,0:17:23.97,0:17:26.35,Main,REIREN,0000,0000,0000,,What are you talking about?!
+Dialogue: 0,0:17:26.91,0:17:30.07,Main,REIREN,0000,0000,0000,,Don't just stand there! Say something!
+Dialogue: 0,0:17:30.60,0:17:34.62,Main,KAI,0000,0000,0000,,Well, I'd be happy to have you, Reiren.
+Dialogue: 0,0:17:34.62,0:17:35.57,Main,REIREN,0000,0000,0000,,H-Hey!
+Dialogue: 0,0:17:35.57,0:17:38.99,Main,GREAT ELDER,0000,0000,0000,,Then I'm counting on you, Reiren.
+Dialogue: 0,0:17:39.73,0:17:43.68,Main,REIREN,0000,0000,0000,,D-Don't say unreasonable things!
+Dialogue: 0,0:17:51.32,0:17:54.30,Main,ZEFVEN,0000,0000,0000,,Make a truce with the celestials, huh?
+Dialogue: 0,0:17:54.87,0:17:58.51,Main,JEANNE,0000,0000,0000,,It comes with a one year limit, \Nbut it's a big step forward.
+Dialogue: 0,0:17:59.16,0:18:01.89,Main,JEANNE,0000,0000,0000,,I would like to leave the rest \Nto the Io Rebel Army.
+Dialogue: 0,0:18:02.22,0:18:04.85,Main,ZEFVEN,0000,0000,0000,,Of course, Jeanne.
+Dialogue: 0,0:18:05.77,0:18:06.89,Main,JEANNE,0000,0000,0000,,Dante.
+Dialogue: 0,0:18:07.56,0:18:11.72,Main,JEANNE,0000,0000,0000,,We greatly appreciate the generous \Nsupplies you offered for our expedition.
+Dialogue: 0,0:18:12.61,0:18:19.03,Main,DANTE,0000,0000,0000,,The Urza and Io Rebel Armies \Nfailed to work together.
+Dialogue: 0,0:18:19.03,0:18:22.72,Main,ZEFVEN,0000,0000,0000,,Your Majesty, surely that is...
+Dialogue: 0,0:18:23.30,0:18:28.04,Main,DANTE,0000,0000,0000,,To defeat the hero of \Nthe celestials and form a truce...
+Dialogue: 0,0:18:28.53,0:18:31.43,Main,DANTE,0000,0000,0000,,If you just look at the result, \Nit's a victory for humanity.
+Dialogue: 0,0:18:32.52,0:18:37.84,Main,DANTE,0000,0000,0000,,However, that means that the tactics you've\N employed up until now will no longer work.
+Dialogue: 0,0:18:38.73,0:18:42.29,Main,DANTE,0000,0000,0000,,Now that we've defeated \Nboth the demon and celestial heroes,
+Dialogue: 0,0:18:42.29,0:18:44.84,Main,DANTE,0000,0000,0000,,they'll no longer take us humans lightly.
+Dialogue: 0,0:18:45.86,0:18:49.21,Main,DANTE,0000,0000,0000,,The spirits and the mythical beasts \Nwill change their perception of us.
+Dialogue: 0,0:18:50.01,0:18:53.77,Main,DANTE,0000,0000,0000,,They'll consider us a substantial threat.
+Dialogue: 0,0:18:54.12,0:18:55.40,Main,JEANNE,0000,0000,0000,,Precisely.
+Dialogue: 0,0:18:55.83,0:19:00.23,Main,DANTE,0000,0000,0000,,To counter that, collaboration between \NRebel Armies will become essential.
+Dialogue: 0,0:19:01.21,0:19:03.48,Main,DANTE,0000,0000,0000,,The commander of the Yulun Rebel Army,
+Dialogue: 0,0:19:03.48,0:19:07.95,Main,DANTE,0000,0000,0000,,which fights against the spirits to the south...
+Dialogue: 0,0:19:08.29,0:19:10.84,Main,DANTE,0000,0000,0000,,is the Lion King, Balmung.
+Dialogue: 0,0:19:12.26,0:19:16.39,Main,DANTE,0000,0000,0000,,I've heard he's an old acquaintance \Nof yours and a veteran hero.
+Dialogue: 0,0:19:16.39,0:19:17.43,Main,DANTE,0000,0000,0000,,Is that true?
+Dialogue: 0,0:19:18.53,0:19:20.68,Main,FALIN,0000,0000,0000,,I am indebted to him.
+Dialogue: 0,0:19:21.49,0:19:24.32,Main,FALIN,0000,0000,0000,,There's no doubt that he is a great commander.
+Dialogue: 0,0:19:25.06,0:19:29.94,Main,DANTE,0000,0000,0000,,What you're saying is that he's a \Ncommander you can trust, unlike me.
+Dialogue: 0,0:19:29.94,0:19:31.44,Main,FALIN,0000,0000,0000,,Not at all.
+Dialogue: 0,0:19:35.14,0:19:37.95,Main,DANTE,0000,0000,0000,,Surprise attack tactics will no longer \Nwork on the other races.
+Dialogue: 0,0:19:38.54,0:19:40.62,Main,DANTE,0000,0000,0000,,You're in for a head-on battle.
+Dialogue: 0,0:19:41.59,0:19:44.47,Main,DANTE,0000,0000,0000,,If you truly do consider Balmung \Na trustworthy commander,
+Dialogue: 0,0:19:44.78,0:19:48.83,Main,DANTE,0000,0000,0000,,you'll want to establish a proper \Nalliance force with them.
+Dialogue: 0,0:19:49.73,0:19:51.36,Main,DANTE,0000,0000,0000,,I repeat,　
+Dialogue: 0,0:19:51.36,0:19:53.70,Main,DANTE,0000,0000,0000,,you're going to need to change your tactics.
+Dialogue: 0,0:19:54.38,0:19:55.94,Main,FALIN,0000,0000,0000,,It's unfortunate.
+Dialogue: 0,0:19:56.89,0:19:58.05,Main,DANTE,0000,0000,0000,,What?
+Dialogue: 0,0:19:58.70,0:20:00.98,Main,FALIN,0000,0000,0000,,Pardon my rudeness.
+Dialogue: 0,0:20:01.55,0:20:04.51,Main,FALIN,0000,0000,0000,,However, I see through your situation.
+Dialogue: 0,0:20:05.27,0:20:07.48,Main,FALIN,0000,0000,0000,,If you simply threw away \Nthat little ego of yours,
+Dialogue: 0,0:20:07.48,0:20:10.72,Main,FALIN,0000,0000,0000,,you could potentially \Nbe a leader to all humanity.
+Dialogue: 0,0:20:11.86,0:20:17.53,Main,DANTE,0000,0000,0000,,Enough talk. I'll leave that to you, Jeanne.
+Dialogue: 0,0:20:18.38,0:20:24.20,Main,JEANNE,0000,0000,0000,,I have no intention of taking on \Nsuch a grand role as leading humanity.
+Dialogue: 0,0:20:24.91,0:20:27.28,Main,JEANNE,0000,0000,0000,,I just want to end the War of the Five Races.
+Dialogue: 0,0:20:27.88,0:20:29.66,Main,JEANNE,0000,0000,0000,,That is my wish.
+Dialogue: 0,0:20:31.82,0:20:33.80,Main,DANTE,0000,0000,0000,,Then begone already,
+Dialogue: 0,0:20:34.57,0:20:37.71,Main,DANTE,0000,0000,0000,,before the spirits and mythical beasts \Ndecide to make their move...
+Dialogue: 0,0:20:46.76,0:20:48.64,Main,RATH=IE,0000,0000,0000,,It's been a while.
+Dialogue: 0,0:20:49.40,0:20:52.27,Main,RATH=IE,0000,0000,0000,,You certainly arrived quickly.
+Dialogue: 0,0:21:00.57,0:21:04.43,Main,RATH=IE,0000,0000,0000,,And to think you'd come without a subordinate...
+Dialogue: 0,0:21:04.43,0:21:07.45,Main,RATH=IE,0000,0000,0000,,You must have really been \Nin a hurry to get here,
+Dialogue: 0,0:21:07.97,0:21:11.32,Main,RATH=IE,0000,0000,0000,,hero of the spirits, Rikugen Kyoko.
+Dialogue: 0,0:21:13.75,0:21:17.61,Main,RATH=IE,0000,0000,0000,,I wasn't expecting Vanessa \Nto be the very first one to fall.
+Dialogue: 0,0:21:18.52,0:21:22.40,Main,RATH=IE,0000,0000,0000,,I suppose even that meticulous \Ndevil can make mistakes.
+Dialogue: 0,0:21:22.82,0:21:24.47,Main,RATH=IE,0000,0000,0000,,Don't you think?
+Dialogue: 0,0:21:25.00,0:21:28.23,Main,RATH=IE,0000,0000,0000,,And Alfreya's ending was just disappointing.
+Dialogue: 0,0:21:28.23,0:21:30.60,Main,RATH=IE,0000,0000,0000,,An awful way to go out.
+Dialogue: 0,0:21:31.18,0:21:35.21,Main,RATH=IE,0000,0000,0000,,His defeat stemmed from his small-minded nature...
+Dialogue: 0,0:21:35.66,0:21:38.68,Main,RATH=IE,0000,0000,0000,,halfheartedly resisting the Last Riser, \Nyet failing to control it.
+Dialogue: 0,0:21:39.41,0:21:44.76,Main,RATH=IE,0000,0000,0000,,Four races, four heroes... \NYet only the two of us remain standing.
+Dialogue: 0,0:21:45.29,0:21:47.95,Main,RATH=IE,0000,0000,0000,,How very, very sad it is.
+Dialogue: 0,0:21:48.97,0:21:53.20,Main,RIKUGEN KYOKO,0000,0000,0000,,Rath=IE, you are lying.
+Dialogue: 0,0:21:53.71,0:21:55.41,Main,RATH=IE,0000,0000,0000,,I see.
+Dialogue: 0,0:21:55.41,0:22:00.08,Main,RATH=IE,0000,0000,0000,,As a sage, you already\N understand the situation.
+Dialogue: 0,0:22:01.37,0:22:03.98,Main,RATH=IE,0000,0000,0000,,Right here and now,
+Dialogue: 0,0:22:05.31,0:22:07.39,Main,RATH=IE,0000,0000,0000,,the spirit race will disappear \Nfrom the world!
+Dialogue: 0,0:23:34.30,0:23:40.02,Main,CAPTION,0000,0000,0000,,{\fad(750,0)\pos(320,315)\fnArial\bord1\c&HFFFFFF&\3c&H000000&\shad0\fs26\fscy130\4c&H808080&}Why Does Nobody\N\NRemember {\c&HFFFFFF&\3c&HBCBE4C&\bord2\blur2\shad0}Me {\3c&H000000&\blur0\bord1\shad0}in This {\3c&H9531C0&\c&HFFFFFF&\bord2\blur2\shad0}World{\blur0\bord1\3c&H000000&}?
+
+ 
